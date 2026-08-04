@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto | Tienda Regional</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+
+        <i class="fa-solid fa-store"></i>
+
+        <h2>Tienda Regional</h2>
+
+    </div>
+
+    <nav id="menu">
+
+        <ul>
+
+            <li><a href="index.html">Inicio</a></li>
+
+            <li><a href="productos.html">Productos</a></li>
+
+            <li><a href="ubicacion.html">Ubicación</a></li>
+
+            <li><a href="nosotros.html">Nosotros</a></li>
+
+            <li><a href="contacto.html">Contacto</a></li>
+
+        </ul>
+
+    </nav>
+
+    <div class="menu-hamburguesa" id="btnMenu">
+
+        <i class="fa-solid fa-bars"></i>
+
+    </div>
+
+</header>
+
+<main>
+
+<section class="contacto">
+
+    <h2>Contáctanos</h2>
+
+    <p class="subtitulo">
+
+        Completa el siguiente formulario y nos comunicaremos contigo lo antes posible.
+
+    </p>
+
+    <form id="formulario">
+
+        <div class="form-group">
+
+            <label>Nombre Completo</label>
+
+            <input type="text"
+                   id="nombre"
+                   placeholder="Ingrese su nombre"
+                   required>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Correo Electrónico</label>
+
+            <input type="email"
+                   id="correo"
+                   placeholder="correo@ejemplo.com"
+                   required>
+
+        </div>
+        <div class="form-group">
+
+            <label>Teléfono</label>
+
+            <input type="tel"
+                   id="telefono"
+                   placeholder="Ingrese su teléfono">
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Asunto</label>
+
+            <select id="asunto" required>
+
+                <option value="">Seleccione una opción</option>
+
+                <option>Consulta</option>
+
+                <option>Sugerencia</option>
+
+                <option>Reclamo</option>
+
+                <option>Otro</option>
+
+            </select>
+
+        </div>
+
+        <div class="form-group">
+
+            <label>Mensaje</label>
+
+            <textarea id="mensaje"
+                      rows="6"
+                      placeholder="Escriba su mensaje..."
+                      required></textarea>
+
+        </div>
+
+        <button type="submit" class="btn">
+
+            Enviar Mensaje
+
+        </button>
+
+    </form>
+
+</section>
+</main>
+
+<footer>
+
+    <div class="footer-contenedor">
+
+        <div>
+
+            <h3>Tienda Regional</h3>
+
+            <p>
+                Estamos comprometidos con ofrecer productos de calidad y una excelente atención a nuestros clientes.
+            </p>
+
+        </div>
+
+        <div>
+
+            <h3>Enlaces</h3>
+
+            <ul>
+
+                <li><a href="index.html">Inicio</a></li>
+
+                <li><a href="productos.html">Productos</a></li>
+
+                <li><a href="ubicacion.html">Ubicación</a></li>
+
+                <li><a href="nosotros.html">Nosotros</a></li>
+
+                <li><a href="contacto.html">Contacto</a></li>
+
+            </ul>
+
+        </div>
+
+        <div>
+
+            <h3>Información</h3>
+
+            <p><i class="fa-solid fa-location-dot"></i> Ciudad de Guatemala</p>
+
+            <p><i class="fa-solid fa-phone"></i> (+502) 2458-1234</p>
+
+            <p><i class="fa-solid fa-envelope"></i> contacto@tiendaregional.com</p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+
+        © 2026 Tienda Regional Guatemala. Todos los derechos reservados.
+
+    </p>
+
+</footer>
+
+<script src="js/app.js"></script>
+
+<script src="js/sheets.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,888 @@
+/*=========================================
+TIENDA REGIONAL GUATEMALA
+Hoja de Estilos Principal
+=========================================*/
+
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#FFF8F0;
+
+    color:#333;
+
+    line-height:1.6;
+
+}
+
+/* VARIABLES */
+
+:root{
+
+    --primario:#8B4513;
+
+    --secundario:#D97706;
+
+    --terciario:#FDE68A;
+
+    --blanco:#ffffff;
+
+    --texto:#333333;
+
+    --gris:#f4f4f4;
+
+    --sombra:0px 8px 20px rgba(0,0,0,.15);
+
+}
+
+/*====================
+HEADER
+====================*/
+
+header{
+
+    background:var(--primario);
+
+    color:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 8%;
+
+    position:sticky;
+
+    top:0;
+
+    z-index:1000;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.logo h2{
+
+    font-size:28px;
+
+}
+
+.logo i{
+
+    font-size:32px;
+
+}
+
+nav ul{
+
+    display:flex;
+
+    list-style:none;
+
+    gap:30px;
+
+}
+
+nav ul li a{
+
+    color:white;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+nav ul li a:hover{
+
+    color:var(--terciario);
+
+}
+
+.menu-hamburguesa{
+
+    display:none;
+
+    font-size:30px;
+
+    cursor:pointer;
+
+}
+
+/*====================
+HERO
+====================*/
+
+.hero{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:80px 8%;
+
+    gap:50px;
+
+}
+
+.hero-texto{
+
+    flex:1;
+
+}
+
+.hero-texto h1{
+
+    font-size:55px;
+
+    color:var(--primario);
+
+    margin-bottom:20px;
+
+}
+
+.hero-texto p{
+
+    margin-bottom:30px;
+
+    font-size:19px;
+
+}
+
+.hero-imagen{
+
+    flex:1;
+
+    text-align:center;
+
+}
+
+.hero-imagen img{
+
+    width:100%;
+
+    max-width:520px;
+
+    border-radius:20px;
+
+    box-shadow:var(--sombra);
+
+}
+
+/*====================
+BOTONES
+====================*/
+
+.btn{
+
+    display:inline-block;
+
+    background:var(--secundario);
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:15px 35px;
+
+    border-radius:40px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.btn:hover{
+
+    background:var(--primario);
+
+    transform:translateY(-5px);
+
+}
+/*====================
+PRODUCTOS DESTACADOS
+====================*/
+
+.destacados{
+
+    padding:80px 8%;
+
+    text-align:center;
+
+}
+
+.destacados h2{
+
+    font-size:42px;
+
+    color:var(--primario);
+
+    margin-bottom:15px;
+
+}
+
+.subtitulo{
+
+    font-size:18px;
+
+    margin-bottom:50px;
+
+    color:#666;
+
+}
+
+.contenedor-productos{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:30px;
+
+}
+
+.producto{
+
+    background:var(--blanco);
+
+    border-radius:15px;
+
+    padding:20px;
+
+    box-shadow:var(--sombra);
+
+    transition:.4s;
+
+}
+
+.producto:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.producto img{
+
+    width:100%;
+
+    height:250px;
+
+    object-fit:cover;
+
+    border-radius:12px;
+
+    margin-bottom:20px;
+
+}
+
+.producto h3{
+
+    color:var(--primario);
+
+    margin-bottom:10px;
+
+}
+
+.producto p{
+
+    margin-bottom:15px;
+
+}
+
+.producto h4{
+
+    color:var(--secundario);
+
+    font-size:24px;
+
+    margin-bottom:20px;
+
+}
+
+.btn-producto{
+
+    display:inline-block;
+
+    background:var(--secundario);
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:12px 25px;
+
+    border-radius:30px;
+
+    transition:.3s;
+
+}
+
+.btn-producto:hover{
+
+    background:var(--primario);
+
+}
+
+/*====================
+BENEFICIOS
+====================*/
+
+.beneficios{
+
+    background:#F8F4EF;
+
+    padding:80px 8%;
+
+    text-align:center;
+
+}
+
+.beneficios h2{
+
+    color:var(--primario);
+
+    font-size:40px;
+
+    margin-bottom:45px;
+
+}
+
+.contenedor-beneficios{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:25px;
+
+}
+
+.beneficio{
+
+    flex:1;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:var(--sombra);
+
+    transition:.4s;
+
+}
+
+.beneficio:hover{
+
+    transform:scale(1.05);
+
+}
+
+.beneficio i{
+
+    font-size:45px;
+
+    color:var(--secundario);
+
+    margin-bottom:20px;
+
+}
+
+.beneficio h3{
+
+    margin-bottom:15px;
+
+    color:var(--primario);
+
+}
+
+.beneficio p{
+
+    font-size:16px;
+
+}
+/*====================
+NOSOTROS
+====================*/
+
+.nosotros{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:50px;
+
+    padding:80px 8%;
+
+}
+
+.nosotros-texto{
+
+    flex:1;
+
+}
+
+.nosotros-texto h2{
+
+    font-size:40px;
+
+    color:var(--primario);
+
+    margin-bottom:20px;
+
+}
+
+.nosotros-texto p{
+
+    text-align:justify;
+
+    margin-bottom:30px;
+
+}
+
+.nosotros-imagen{
+
+    flex:1;
+
+    text-align:center;
+
+}
+
+.nosotros-imagen img{
+
+    width:100%;
+
+    max-width:500px;
+
+    border-radius:20px;
+
+    box-shadow:var(--sombra);
+
+}
+
+/*====================
+VISÍTANOS
+====================*/
+
+.visitanos{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    gap:50px;
+
+    padding:80px 8%;
+
+    background:var(--gris);
+
+}
+
+.visita-imagen{
+
+    flex:1;
+
+}
+
+.visita-imagen img{
+
+    width:100%;
+
+    border-radius:20px;
+
+    box-shadow:var(--sombra);
+
+}
+
+.visita-info{
+
+    flex:1;
+
+}
+
+.visita-info h2{
+
+    font-size:40px;
+
+    color:var(--primario);
+
+    margin-bottom:20px;
+
+}
+
+.visita-info p{
+
+    margin-bottom:15px;
+
+}
+
+/*====================
+FOOTER
+====================*/
+
+footer{
+
+    background:var(--primario);
+
+    color:white;
+
+    padding:50px 8%;
+
+}
+
+.footer-contenedor{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:30px;
+
+    flex-wrap:wrap;
+
+}
+
+.footer-contenedor h3{
+
+    margin-bottom:15px;
+
+}
+
+.footer-contenedor ul{
+
+    list-style:none;
+
+}
+
+.footer-contenedor ul li{
+
+    margin-bottom:10px;
+
+}
+
+.footer-contenedor ul li a{
+
+    color:white;
+
+    text-decoration:none;
+
+    transition:.3s;
+
+}
+
+.footer-contenedor ul li a:hover{
+
+    color:var(--terciario);
+
+}
+
+footer hr{
+
+    margin:30px 0;
+
+    border:1px solid rgba(255,255,255,.3);
+
+}
+
+.copyright{
+
+    text-align:center;
+
+    font-size:15px;
+
+}
+
+/*====================
+RESPONSIVE
+====================*/
+
+@media(max-width:992px){
+
+.hero,
+.nosotros,
+.visitanos{
+
+    flex-direction:column;
+
+    text-align:center;
+
+}
+
+.contenedor-productos{
+
+    grid-template-columns:repeat(2,1fr);
+
+}
+
+.contenedor-beneficios{
+
+    flex-direction:column;
+
+}
+
+.footer-contenedor{
+
+    flex-direction:column;
+
+}
+
+}
+
+@media(max-width:768px){
+
+nav{
+
+    display:none;
+
+}
+
+.menu-hamburguesa{
+
+    display:block;
+
+}
+
+.hero-texto h1{
+
+    font-size:38px;
+
+}
+
+.contenedor-productos{
+
+    grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.hero{
+
+    padding:50px 5%;
+
+}
+
+.destacados,
+.beneficios,
+.nosotros,
+.visitanos{
+
+    padding:50px 5%;
+
+}
+
+.hero-texto h1{
+
+    font-size:30px;
+
+}
+
+.btn,
+.btn-producto{
+
+    width:100%;
+
+    text-align:center;
+
+}
+
+}
+/*=========================================
+MENÚ HAMBURGUESA
+=========================================*/
+
+@media (max-width:768px){
+
+    nav{
+
+        display:none;
+
+        width:100%;
+
+        background:var(--primario);
+
+        position:absolute;
+
+        top:80px;
+
+        left:0;
+
+        padding:20px;
+
+    }
+
+    nav.mostrar{
+
+        display:block;
+
+    }
+
+    nav ul{
+
+        flex-direction:column;
+
+        gap:15px;
+
+        text-align:center;
+
+    }
+
+    .menu-hamburguesa{
+
+        display:block;
+
+    }
+
+}
+/*=========================================
+FORMULARIO
+=========================================*/
+
+.contacto{
+
+    padding:80px 8%;
+
+}
+
+form{
+
+    max-width:700px;
+
+    margin:auto;
+
+}
+
+.form-group{
+
+    margin-bottom:20px;
+
+}
+
+.form-group label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-weight:bold;
+
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #ccc;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    font-family:'Poppins',sans-serif;
+
+}
+
+textarea{
+
+    resize:vertical;
+
+}
+/*=========================================
+BUSCADOR
+=========================================*/
+
+.buscador{
+
+    width:100%;
+
+    max-width:450px;
+
+    padding:15px;
+
+    margin:30px auto;
+
+    display:block;
+
+    border-radius:30px;
+
+    border:2px solid var(--primario);
+
+    font-size:17px;
+
+}
+/*=========================================
+CARRITO
+=========================================*/
+
+.carrito{
+
+    margin:60px auto;
+
+    max-width:700px;
+
+    background:white;
+
+    padding:30px;
+
+    border-radius:15px;
+
+    box-shadow:var(--sombra);
+
+}
+
+.carrito h2{
+
+    color:var(--primario);
+
+    margin-bottom:20px;
+
+}
+
+#lista-carrito p{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin-bottom:10px;
+
+}

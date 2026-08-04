@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Productos | Tienda Regional</title>
+
+    <link rel="stylesheet" href="css/estilo.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+
+        <i class="fa-solid fa-store"></i>
+
+        <h2>Tienda Regional</h2>
+
+    </div>
+
+    <nav id="menu">
+
+        <ul>
+
+            <li><a href="index.html">Inicio</a></li>
+
+            <li><a href="productos.html">Productos</a></li>
+
+            <li><a href="ubicacion.html">Ubicación</a></li>
+
+            <li><a href="nosotros.html">Nosotros</a></li>
+
+            <li><a href="contacto.html">Contacto</a></li>
+
+        </ul>
+
+    </nav>
+
+    <div class="menu-hamburguesa" id="btnMenu">
+
+        <i class="fa-solid fa-bars"></i>
+
+    </div>
+
+</header>
+
+<main>
+
+<section class="destacados">
+
+    <h2>Nuestro Catálogo</h2>
+
+    <p class="subtitulo">
+
+        Explora nuestros productos regionales y agrégalos al carrito de compras.
+
+    </p>
+
+    <input type="text"
+           id="buscar"
+           placeholder="Buscar producto..."
+           class="buscador">
+
+    <div class="contenedor-productos">
+        <!-- Producto 1 -->
+
+        <article class="producto">
+
+            <img src="https://images.pexels.com/photos/13806402/pexels-photo-13806402.jpeg" alt="Café Premium">
+
+            <h3>Café Premium</h3>
+
+            <p>Café guatemalteco de alta calidad, tostado artesanalmente.</p>
+
+            <h4>Q85.00</h4>
+
+            <button class="btn-producto agregar-carrito">
+                Agregar al carrito
+            </button>
+
+        </article>
+
+        <!-- Producto 2 -->
+
+        <article class="producto">
+
+            <img src="https://images.pexels.com/photos/34567223/pexels-photo-34567223.jpeg" alt="Chocolate Artesanal">
+
+            <h3>Chocolate Artesanal</h3>
+
+            <p>Chocolate elaborado con cacao 100% guatemalteco.</p>
+
+            <h4>Q45.00</h4>
+
+            <button class="btn-producto agregar-carrito">
+                Agregar al carrito
+            </button>
+
+        </article>
+
+        <!-- Producto 3 -->
+
+        <article class="producto">
+
+            <img src="https://images.pexels.com/photos/8820432/pexels-photo-8820432.jpeg" alt="Miel Natural">
+
+            <h3>Miel Natural</h3>
+
+            <p>Miel pura producida por apicultores nacionales.</p>
+
+            <h4>Q55.00</h4>
+
+            <button class="btn-producto agregar-carrito">
+                Agregar al carrito
+            </button>
+
+        </article>
+
+        <!-- Producto 4 -->
+
+        <article class="producto">
+
+            <img src="https://images.pexels.com/photos/37568646/pexels-photo-37568646.jpeg" alt="Cardamomo">
+
+            <h3>Cardamomo</h3>
+
+            <p>Especia guatemalteca de excelente aroma y calidad.</p>
+
+            <h4>Q38.00</h4>
+
+            <button class="btn-producto agregar-carrito">
+                Agregar al carrito
+            </button>
+
+        </article>
+
+        <!-- Producto 5 -->
+
+        <article class="producto">
+
+            <img src="https://www.pexels.com/es-es/foto/tejedora-tradicional-guatemalteca-en-accion-31776906/" alt="Artesanía">
+
+            <h3>Artesanía Maya
+                <!-- PANEL DEL CARRITO -->
+
+<section class="carrito">
+
+    <h2>🛒 Carrito de Compras</h2>
+
+    <div id="lista-carrito">
+
+        <p>No hay productos agregados.</p>
+
+    </div>
+
+    <h3>Total: <span id="total">Q0.00</span></h3>
+
+    <button class="btn" id="vaciar-carrito">
+
+        Vaciar Carrito
+
+    </button>
+
+</section>
+
+</main>
+
+<footer>
+
+    <div class="footer-contenedor">
+
+        <div>
+
+            <h3>Tienda Regional</h3>
+
+            <p>
+                Productos guatemaltecos de excelente calidad elaborados por artesanos y productores nacionales.
+            </p>
+
+        </div>
+
+        <div>
+
+            <h3>Enlaces</h3>
+
+            <ul>
+
+                <li><a href="index.html">Inicio</a></li>
+
+                <li><a href="productos.html">Productos</a></li>
+
+                <li><a href="nosotros.html">Nosotros</a></li>
+
+                <li><a href="ubicacion.html">Ubicación</a></li>
+
+                <li><a href="contacto.html">Contacto</a></li>
+
+            </ul>
+
+        </div>
+
+        <div>
+
+            <h3>Contacto</h3>
+
+            <p>📍 Ciudad de Guatemala</p>
+
+            <p>📞 (+502) 2458-1234</p>
+
+            <p>📧 contacto@tiendaregional.com</p>
+
+        </div>
+
+    </div>
+
+    <hr>
+
+    <p class="copyright">
+
+        © 2026 Tienda Regional Guatemala. Todos los derechos reservados.
+
+    </p>
+
+</footer>
+
+<script src="js/app.js"></script>
+
+<script src="js/carrito.js"></script>
+
+</body>
+</html>
