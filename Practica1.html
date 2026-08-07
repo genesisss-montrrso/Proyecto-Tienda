@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Academy Secretariado Bilingüe | Aprende Taquigrafía, Inglés y Tecnología</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root{
+    --primary:#0D47A1;
+    --secondary:#1976D2;
+    --accent:#FFC107;
+    --light:#F5F7FA;
+    --dark:#263238;
+    --white:#FFFFFF;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Montserrat',sans-serif;
+    background:var(--light);
+    color:var(--dark);
+    line-height:1.6;
+}
+
+header{
+    background:linear-gradient(90deg,var(--primary),var(--secondary));
+    color:white;
+    padding:18px 6%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 4px 12px rgba(0,0,0,.15);
+}
+
+.logo{
+    font-size:1.7rem;
+    font-weight:bold;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    font-weight:600;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:var(--accent);
+}
+
+.hero{
+    background:linear-gradient(rgba(13,71,161,.75),rgba(25,118,210,.75)),
+    url('https://images.pexels.com/photos/3184465/pexels-photo-3184465.jpeg');
+    background-size:cover;
+    background-position:center;
+    color:white;
+    text-align:center;
+    padding:120px 8%;
+}
+
+.hero h1{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.hero p{
+    font-size:1.2rem;
+    max-width:800px;
+    margin:auto;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:35px;
+    background:var(--accent);
+    color:black;
+    padding:15px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+section{
+    padding:80px 8%;
+}
+
+section h2{
+    text-align:center;
+    color:var(--primary);
+    font-size:2.2rem;
+    margin-bottom:40px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,.10);
+    transition:.3s;
+    border-bottom:5px solid var(--primary);
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card h3{
+    color:var(--primary);
+    margin-bottom:15px;
+}
+
+.card p{
+    color:#555;
+}
+
+ul.beneficios{
+    max-width:900px;
+    margin:auto;
+    list-style:none;
+}
+
+ul.beneficios li{
+    background:white;
+    margin:15px 0;
+    padding:18px;
+    border-left:6px solid var(--accent);
+    border-radius:8px;
+    box-shadow:0 5px 10px rgba(0,0,0,.08);
+}
+
+.contacto{
+    background:linear-gradient(90deg,var(--primary),var(--secondary));
+    color:white;
+}
+
+.contacto h2{
+    color:white;
+}
+
+.contact-container{
+    max-width:700px;
+    margin:auto;
+}
+
+.form-group{
+    margin-bottom:18px;
+}
+
+.form-group label{
+    display:block;
+    margin-bottom:8px;
+    font-weight:bold;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+}
+
+.form-group textarea{
+    resize:vertical;
+}
+
+button{
+    background:var(--accent);
+    color:black;
+    border:none;
+    padding:15px 30px;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+@media(max-width:768px){
+
+header{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    flex-direction:column;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:2.2rem;
+}
+
+.hero p{
+    font-size:1rem;
+}
+
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">
+📘 Academy Secretariado Bilingüe
+</div>
+
+<nav>
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#cursos">Cursos</a></li>
+<li><a href="#tecnologia">Tecnología</a></li>
+<li><a href="#beneficios">Beneficios</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+</nav>
+
+</header>
+
+<section class="hero" id="inicio">
+
+<h1>Conviértete en una Secretaria Bilingüe Profesional</h1>
+
+<p>
+Aprende Taquigrafía Gregg, Inglés Empresarial, Redacción Comercial,
+Microsoft Office y Archivo con una metodología moderna,
+práctica y enfocada al mundo laboral.
+</p>
+
+<a href="#contacto" class="btn">
+¡Quiero Inscribirme!
+</a>
+
+</section>
+
+<section id="cursos">
+
+<h2>¿Qué aprenderás?</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>✍️ Taquigrafía Gregg</h3>
+<p>
+Domina la escritura rápida mediante el sistema Gregg
+para tomar dictados con precisión y velocidad.
+</p>
+</div>
+
+<div class="card">
+<h3>🇺🇸 Inglés Empresarial</h3>
+<p>
+Desarrolla habilidades para comunicarte en inglés
+dentro del ambiente empresarial y administrativo.
+</p>
+</div>
+
+<div class="card">
+<h3>📄 Redacción Comercial</h3>
+<p>
+Aprende a elaborar cartas comerciales, memorandos,
+informes, solicitudes y otros documentos empresariales.
+</p>
+</div>
+
+<div class="card">
+<h3>📂 Archivo y Correspondencia</h3>
+<p>
+Organiza documentos físicos y digitales utilizando
+las técnicas modernas de archivo.
+</p>
+</div>
+
+</div>
+
+</section>
+<section id="tecnologia">
+
+<h2>Tecnología para la Oficina</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>💻 Microsoft Word</h3>
+<p>
+Aprende a crear cartas comerciales, informes, memorandos, currículums y documentos profesionales con excelente presentación.
+</p>
+</div>
+
+<div class="card">
+<h3>📊 Microsoft Excel</h3>
+<p>
+Organiza información utilizando tablas, fórmulas, funciones y gráficos para el trabajo administrativo.
+</p>
+</div>
+
+<div class="card">
+<h3>📽️ Microsoft PowerPoint</h3>
+<p>
+Diseña presentaciones creativas para exposiciones, reuniones y proyectos empresariales.
+</p>
+</div>
+
+<div class="card">
+<h3>🌐 Google Workspace</h3>
+<p>
+Aprende a trabajar con Documentos, Hojas de Cálculo, Presentaciones, Drive y Formularios de Google.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="beneficios">
+
+<h2>¿Por qué estudiar con nosotros?</h2>
+
+<ul class="beneficios">
+
+<li>✅ Aprende Taquigrafía Gregg desde nivel básico hasta avanzado.</li>
+
+<li>✅ Desarrolla tu inglés para el ambiente laboral.</li>
+
+<li>✅ Domina Microsoft Office y herramientas digitales.</li>
+
+<li>✅ Clases prácticas con ejercicios reales.</li>
+
+<li>✅ Certificado al finalizar el curso.</li>
+
+<li>✅ Material digital disponible las
